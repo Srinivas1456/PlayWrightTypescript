@@ -7,6 +7,7 @@ test('One Hr Employee Login', async ({ page }) => {
 
   await page.getByPlaceholder('••••••••••').fill('Test@12345');
   await page.getByRole('button', { name: 'Sign in '}).click();
+  // pushing to main and testing the code
 
 
 });
