@@ -9,5 +9,7 @@ test('One Hr Employee Login', async ({ page }) => {
   await page.getByRole('button', { name: 'Sign in '}).click();
   // pushing to main and testing the code
 
+  await expect(page).toHaveURL('https://nforce-one-hr-git-dev-nforce-one.vercel.app/dashboard');
+
 
 });
